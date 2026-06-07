@@ -1,12 +1,14 @@
 {
   "name": "impacthub-client",
   "version": "3.0.0",
-  "description": "ImpactHub Volunteer Platform — Frontend",
+  "description": "ImpactHub Volunteer Platform \u2014 Frontend",
   "type": "module",
-  "engines": { "node": ">=18.0.0" },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "lint": "echo 'No lint configured'"
   },

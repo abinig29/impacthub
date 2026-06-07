@@ -1,12 +1,14 @@
 {
   "name": "impacthub-server",
   "version": "3.0.0",
-  "description": "ImpactHub Volunteer Platform — Backend API",
+  "description": "ImpactHub Volunteer Platform \u2014 Backend API",
   "main": "index.js",
-  "engines": { "node": ">=18.0.0" },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js",
     "lint": "echo 'No lint configured'"
   },
   "dependencies": {
